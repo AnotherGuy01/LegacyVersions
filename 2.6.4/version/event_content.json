@@ -26,9 +26,9 @@
         },
         {
             "eventId": "Winter2018",
-            "mainEndTime": "2019-01-03T19:00:00",
-            "postEndTime": "2019-01-03T19:00:00",
-            "startTime": "2018-12-17T19:00:00"
+            "mainEndTime": "2027-03-03T19:00:00",
+            "postEndTime": "2027-03-03T19:00:00",
+            "startTime": "2026-12-11T00:00:00"
         },
         {
             "eventId": "Lunar2019",
